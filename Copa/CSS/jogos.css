@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #003b20;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    width: 100%;
+    height: 85px;
+    background-color: #002b18;
+    border-bottom: 3px solid #f5d000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding-left: 60px;
+    padding-right: 60px;
+    box-shadow: 0 4px 12px #001a0f;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.links {
+    display: flex;
+    gap: 45px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #f5d000;
+    border-bottom-color: #f5d000;
+}
+
+.titulo {
+    text-align: center;
+    padding-top: 55px;
+    padding-bottom: 40px;
+    background-color: #005b32;
+    border-bottom: 1px solid #087f46;
+}
+
+.titulo h1 {
+    color: #f5d000;
+    font-size: 48px;
+    letter-spacing: 4px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    text-shadow: 3px 3px 0 #003b20;
+}
+
+.titulo p {
+    color: #dddddd;
+    font-size: 17px;
+    margin: 0;
+}
+
+.jogos {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 40px;
+    padding-bottom: 70px;
+}
+
+.jogos h2 {
+    color: #f5d000;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: 3px;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #087f46;
+}
+
+.jogo {
+    position: relative;
+    background-color: #07552f;
+    border: 2px solid #087f46;
+    border-radius: 8px;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 15px #001f12;
+    transition: 0.3s;
+}
+
+.jogo:hover {
+    border-color: #f5d000;
+    box-shadow: 0 10px 22px #001a0f;
+    transform: translateY(-4px);
+}
+
+.jogo h3 {
+    color: white;
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.jogo p {
+    color: #f5d000;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.derrota {
+    background-color: #4b2020;
+    border-color: #b72b2b;
+}
+
+.derrota:hover {
+    border-color: #ff5555;
+}
+
+.derrota h3 {
+    color: white;
+}
+
+.derrota p {
+    color: #ff7777;
+}
+
+.rodape {
+    min-height: 110px;
+    background-color: #002b18;
+    border-top: 3px solid #f5d000;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    box-sizing: border-box;
+}
+
+.rodape h3 {
+    color: #f5d000;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.rodape p {
+    color: #dddddd;
+    font-size: 13px;
+    margin: 0;
+}
